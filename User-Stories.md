@@ -1,6 +1,3 @@
-
-# User Stories
-
 # Users
 
 ### C: As a new user, I'd like to be able to sign up for an account so that I can start posting and spreading posts to friends that I can add.

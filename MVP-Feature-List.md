@@ -1,6 +1,6 @@
 # MVP: Minimum to Pass
 
-## Users (CRUD)
+## Users (CR)
  - A new user can sign up for an account
  - An existing user can log into their account
  - Any user can log in automatically with the Demo User button
